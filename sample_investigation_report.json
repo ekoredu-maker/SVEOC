@@ -1,0 +1,17 @@
+{
+  "targetCaseNo": "2026-0001",
+  "investigator": {
+    "name": "조사관 홍길동",
+    "org": "학교폭력제로센터",
+    "date": "2026-04-13",
+    "summary": "관련 학생 면담 및 자료 확인 결과, 반복적 언어폭력 정황이 확인되어 심의 요청 검토가 필요합니다."
+  },
+  "committee": {
+    "result": "심의위원회 요청",
+    "memo": "목격학생 진술 추가 확보 후 사례회의 상정",
+    "committeeDate": "2026-04-20",
+    "actionCode": ""
+  },
+  "status": "조사중",
+  "reviewStage": "사례회의 예정"
+}

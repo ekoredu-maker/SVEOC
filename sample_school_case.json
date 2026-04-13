@@ -1,0 +1,27 @@
+{
+  "caseNo": "2026-0001",
+  "receivedAt": "2026-04-13T09:00",
+  "incidentDate": "2026-04-12",
+  "schoolName": "샘플초등학교",
+  "schoolLevel": "초등학교",
+  "reportSource": "학교 직접 보고",
+  "incidentPlace": "교실",
+  "urgency": "일반",
+  "investRoute": "조사관 배정 요청",
+  "violenceTypes": [
+    "언어폭력",
+    "따돌림"
+  ],
+  "victims": [
+    "김OO(5-2)"
+  ],
+  "perps": [
+    "이OO(5-2)"
+  ],
+  "schoolContact": "생활교육부장 홍길동",
+  "schoolSubmission": "자료 제출 완료",
+  "deadlineAt": "2026-04-15T09:00",
+  "summary": "피해학생이 반복적인 언어폭력과 따돌림을 당했다는 내용으로 학교가 보고한 사안입니다.",
+  "initialAction": "피해학생 보호자 통보, 학생 분리 지도",
+  "memo": "내부 검토용 샘플"
+}
